@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Engineering student (AI&DS) | UAV & IoT enthusiast<br><br>I build projects in IoT, computer vision, and AI/ML, focusing on real-time monitoring and safety systems.<br><br>🔹 Forest Fire Detection using IoT<br>🔹 Drone-based surveillance (Gagan Netra)<br>🔹 Object detection with YOLOv8<br><br>I enjoy learning new technologies and turning ideas into working systems.
 
 
